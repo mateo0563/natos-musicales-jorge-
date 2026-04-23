@@ -1,0 +1,67 @@
+[
+  {
+    "nota": "SOL",
+    "figura": "NEGRA",
+    "octava": 4
+  },
+  {
+    "nota": "SOL",
+    "figura": "NEGRA",
+    "octava": 4
+  },
+  {
+    "nota": "SOL",
+    "figura": "NEGRA",
+    "octava": 4
+  },
+  {
+    "nota": "LA",
+    "figura": "BLANCA",
+    "octava": 4
+  },
+  {
+    "nota": "SOL",
+    "figura": "BLANCA",
+    "octava": 4
+  },
+  {
+    "nota": "DO",
+    "figura": "BLANCA",
+    "octava": 5
+  },
+  {
+    "nota": "SI",
+    "figura": "REDONDA",
+    "octava": 4
+  },
+  {
+    "nota": "SOL",
+    "figura": "NEGRA",
+    "octava": 4
+  },
+  {
+    "nota": "SOL",
+    "figura": "NEGRA",
+    "octava": 4
+  },
+  {
+    "nota": "LA",
+    "figura": "BLANCA",
+    "octava": 4
+  },
+  {
+    "nota": "SOL",
+    "figura": "BLANCA",
+    "octava": 4
+  },
+  {
+    "nota": "RE",
+    "figura": "BLANCA",
+    "octava": 5
+  },
+  {
+    "nota": "DO",
+    "figura": "REDONDA",
+    "octava": 5
+  }
+]
